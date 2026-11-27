@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://stayfinder-backend-id9a.onrender.com/api";
 
 export const getHotels = async () => {
   const response = await fetch(`${API_URL}/hotels`);
